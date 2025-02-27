@@ -1,7 +1,7 @@
 # Static :zap: User Guide
 
 ## Table of content
-[[Installation|installation]]  
+[[Installation|User-Guide#installation]]  
 [[Starting a new project|starting-a-new-project]]  
 
 ## Installation
