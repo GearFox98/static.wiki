@@ -2,4 +2,4 @@
 
 Here you'll find **user** and **developer** guides!
 
-[[User guide|User-Guide]]
+[[User guide|User-Guide]] | [[Developer Guide|Developer-Guide]]
