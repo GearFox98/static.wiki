@@ -2,7 +2,8 @@
 
 ## Table of content
 [[Installation|User-Guide#installation]]  
-[[Starting a new project|starting-a-new-project]]  
+[[Starting a new project|User-Guide#starting-a-new-project]]  
+[[Using Static :zap:|User-Guide#using-static-zap]]  
 
 ## Installation
 Static :zap: can be installed via `dpkg` on Debian-like systems using the deb package provided in the [release](https://github.com/GearFox98/static/releases) section.  
