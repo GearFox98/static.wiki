@@ -48,3 +48,62 @@ For the scripts in the root of the project folder:
 The pieces of code here are separated into two files, one called `header.html` and `footer.html`, this are regular HTML files and are contained in `html` folder. As pointed before, this will be the information repeating at each page. It is allowed to integrate external scripts and styles into the `<head>` tags as long as you place them into the `data` folder or you're getting them from a CDN. Static doesn't really care about HTML stuff as long as the files have the default names.
 
 ### Page Blocks
+Pages are written as Python modules, it is necessary to keep `__init__.py` in the folder.  
+This scripts will return a formatted text, for convenience all pages scripts must have a function called `get()` in order to return this text. Formatting is done via variables. If there's needed to include media stuff, it could be made manually or with the _media()_ function in `stutils.py`. An example is explained below.
+
+```python3
+from stutils import media
+
+var = "It works!"
+
+def get():
+    return f'''
+    <div class="card">
+        <h1>{var}</h1>
+        <img src={media('static.png')} alt='static' />
+        <p>Now it's time to build new stuff!</p>
+        <p>Go change the code in pages. Keep it simple and stable!</p>
+    </div>
+    '''
+```
+
+Media values can be stores in variables as well. This will only require to provide the name of the file in media as a parameter. The function will take care of the rest.
+
+### Routing...
+As part of the site building, there's needed to tailor each page together, this is done with `routes.py` script. All you have to do is to import your pages, set them in ROUTES variable and call them inside `build()` function.
+
+```python3
+from stutils import build_content
+
+# Import each page from 'pages' directory
+from pages import (
+    index,
+    about
+)
+
+BUILD_DIR = "build/{0}.html"
+HTML = "html/{0}.html"
+DATA = "data"
+
+ROUTES = [
+    "index",
+    "about"
+]
+
+# Call build_content with putting the name of the pages (ROUTES) as first argument
+# and the second must be the content of the page generated from their respective functions.
+def build():
+    build_content(
+        ROUTES,
+        [
+            index.get(),
+            about.get()
+        ]
+    )
+```
+
+Notice that you must call each page at the same position as set in ROUTES variable.
+
+### Ready. Set. Build!
+With all this set, you're ready to build your site!  
+Place yourself in the root of your project and call `static build`, this will check the structure, generate the page blocks and tailor them together using the pieces of HTML placed in `html` folder. Once the tool finishes, you can retrieve your site from `dist` folder. Make sure everything is alright before publishing!
