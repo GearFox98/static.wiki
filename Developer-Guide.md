@@ -1,2 +1,2 @@
-# Static :zap: Developer Guide
+# Static ⚡ Developer Guide
 TODO
