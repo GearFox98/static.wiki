@@ -1,4 +1,4 @@
-# Static :zap: User Guide
+# Static ⚡ User Guide
 
 ## Table of content
 [[Installation|User-Guide#installation]]  
@@ -27,7 +27,7 @@ Issue `chmod +x static-init` in the location you've copied the tool. Lastly, add
 Assuming you installed Static in your distro, or set the `path` variable to it's location, you can start a new project by issuing `static-init <path>`  
 The _path_ argument takes a location to start your new project. This will create a copy of the tool structure into the defined location.
 
-## Using Static :zap:
+## Using Static ⚡
 Static projects have the same structure:  
 | Folder | Function |
 | ------ | -------- |
