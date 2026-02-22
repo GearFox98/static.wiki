@@ -11,7 +11,7 @@ Alternatively you can clone the repository and place _static_ where you'd need i
 
 | Dependencies |
 | ------------ |
-| Python 3|
+| Python 3 |
 
 ### Debian
 For Debian and derivatives, you can use the deb package. Open your terminal and look for the directory you've placed the package, then run
